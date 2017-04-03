@@ -7,8 +7,11 @@ Tools to optimize devices with python and meep.
 
 The first step is to create the computation domain, input and output guides and the device. The create_geo,py tool creates a h5 with the refractive index. The device refractive index is define by a arbitrary matrix (.csv file)  
 
-Use example:
-    python create_geo.py --LX 20 --LY 20  --n_low 1.45 -_high 2.00 -r 0.05 --x_in 0.0 --y_in 8.7 --lx_in 10 --ly_in 0.6 --x_dev 6.5 --y_dev 6.5 --lx_dev 5.0 --ly_dev 5.0 --x_out 10 --y_out 8.4 --lx_out 10 --ly_out 1.200 -o new.h5 
+### Use example:
+
+Create a 0.6um waveguide to a 1.2um waveguide with SiN/SiO index contrast using a random device with 0.050um resolution.
+
+`python create_geo.py --LX 20 --LY 20  --n_low 1.45 --n_high 2.00 -r 0.05 --x_in 0.0 --y_in 8.7 --lx_in 10 --ly_in 0.6 --x_dev 6.5 --y_dev 6.5 --lx_dev 5.0 --ly_dev 5.0 --x_out 10 --y_out 8.4 --lx_out 10 --ly_out 1.200 -o coupler.h5` 
 
 ![](https://docs.google.com/drawings/d/1INrTaR-B4FhAYusI95KUKOuAc19aWttI0jVuRC_isM0/pub?w=480&h=360)
 
