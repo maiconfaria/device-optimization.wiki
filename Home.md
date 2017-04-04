@@ -15,7 +15,9 @@ Create a 0.6um waveguide to a 1.2um waveguide with SiN/SiO index contrast using 
 
 ![](https://docs.google.com/drawings/d/1INrTaR-B4FhAYusI95KUKOuAc19aWttI0jVuRC_isM0/pub?w=480&h=360)
 
+Create a single 1.2um waveguide
 
+`python create_geo.py --LX 20 --LY 20 --n_low 1.45 --n_high 2.00 -r 0.05 --no-in  --no-dev  --x_out 0 --y_out 8.4 --lx_out 20 --ly_out 1.200 -o output-wv.h5` 
 
     $ python create_geo.py -h
     usage: create_geo.py [-h] [--LX LX] [--LY LY] [--n_low N_LOW]
